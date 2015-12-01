@@ -13,6 +13,17 @@
 
 ## Источники
 
-* [BoardGameGeek](http://www.boardgamegeek.com)
-* [Tesera](http://tesera.ru)
-* [GaGaGames](http://gaga.ru)
+### [BoardGameGeek](http://www.boardgamegeek.com)
+
+* Данные по ≈ 80000 играм
+* Есть [API](http://www.boardgamegeek.com/xmlapi)
+
+### [Tesera](http://tesera.ru)
+
+* Данные по ≈ 10000 играм
+* Нет API (или не найдено), нужно парсить
+
+### [GaGaGames](http://gaga.ru)
+
+* Данные по ≈ 200 играм
+* Нет API (или не найдено), нужно парить
